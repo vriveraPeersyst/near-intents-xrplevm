@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../intents-to-xrplevm/near-mobile"
+		},
+		{
+			"path": "../../intents-to-xrplevm/defuse-frontend"
+		}
+	],
+	"settings": {}
+}
